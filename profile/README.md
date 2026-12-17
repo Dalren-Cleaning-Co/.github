@@ -13,4 +13,4 @@ We build tools for cleaners — transparent pricing, smart scheduling, and portf
 
 ---
 
-🧹 [Book a cleaning](https://dalrencleaning.com) · 📍 Washington County, UT
+🧹 [Book a cleaning](https://dalrencleaning.co) · 📍 Washington County, UT
